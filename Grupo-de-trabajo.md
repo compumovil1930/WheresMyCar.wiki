@@ -7,6 +7,7 @@ Estudiante de Ingeniería de Sistemas con énfasis en Redes y Sistemas Distribui
 ***
 ### Carlos Yañez
 ![](https://avatars0.githubusercontent.com/u/39194115?s=400&u=65784c6d069d90e8b5f077ec991663b35c7c7c7e&v=4)
+
 Estudiante de Ingeniería de Sistemas con énfasis en Redes y Sistemas Distribuidos, y Sistemas de Información. Habilidades en el uso de herramientas para procesamiento de imágenes satelitales y sistemas de informacion geográfica. Además de la ingeniería de sistemas me interesan la música y el deporte. 
 ***
 ### Esteban Valero
