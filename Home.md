@@ -3,7 +3,7 @@ Este proyecto busca ayudar a las personas a localizar su vehículo y llegar a el
 ## Integrantes
 ### Diego Guevara
 ### Esteban Valero
-### Diego Gan
+### Diego Gamboa
 ### Camilo Calderón
 ### Carlos Yáñez
 ## Entregables
