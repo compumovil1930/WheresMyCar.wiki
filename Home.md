@@ -5,5 +5,5 @@
 Este proyecto busca ayudar a las personas a localizar su vehículo y llegar a el mediante el uso de geoposicionamiento y fotografías. Además se ofrece a los usuarios una calculadora del costo del servicio de parqueadero.
 ## Entregables
 ### Diagrama de clases
-![](https://ibb.co/6sLQ2wP)
+![](https://drive.google.com/file/d/15uqUIIdnc0r5CzZ0QlPYD0bIUFaV_1jC/view?usp=sharing)
 ### Diagrama de casos de uso
