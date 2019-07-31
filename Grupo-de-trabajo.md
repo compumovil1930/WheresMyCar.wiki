@@ -19,6 +19,6 @@ Estudiante de Ingeniería de Sistemas con énfasis en Redes y Sistemas Distribui
 ### Camilo Calderón
 ![](https://avatars1.githubusercontent.com/u/46984337?s=40&v=4)
 
-Estudiante de Ingeniería de Sistemas con énfasis en Desarrollo de Software. Habiliadades en el desarrollo software en  herramientas para la automatización de procesos, web y analítica de datos. Adiocionalmente un disfruto mucho jugar baloncesto y viajar.
+Estudiante de Ingeniería de Sistemas con énfasis en Desarrollo de Software. Habilidades en el desarrollo software en herramientas para la automatización de procesos, web y analítica de datos. Adicionalmente un disfruto mucho jugar baloncesto y viajar.
 
 ***
