@@ -11,7 +11,7 @@ Estudiante de Ingeniería de Sistemas con énfasis en Redes y Sistemas Distribui
 Estudiante de Ingeniería de Sistemas con énfasis en Redes y Sistemas Distribuidos, y Sistemas de Información. Habilidades en el uso de herramientas para procesamiento de imágenes satelitales y sistemas de informacion geográfica. Además de la ingeniería de sistemas me interesan la música y el deporte. 
 ***
 ### Esteban Valero
-![](https://ibb.co/jJjb4Qg)
+![](https://avatars2.githubusercontent.com/u/28914619?s=400&u=e0ab895f05acc947c22ed0fe53663aa890f6d61b&v=4)
 Estudiante de ingeniería de sistemas con énfasis en construcción de software y sistemas de información, interesado en lo último en tendencias respecto a desarrollo web.
 
 ***
