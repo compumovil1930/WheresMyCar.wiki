@@ -7,4 +7,4 @@ Este proyecto busca ayudar a las personas a localizar su vehículo y llegar a el
 ### Diagrama de clases
 ![](img/ClassDiagram.jpg)
 ### Diagrama de casos de uso
-![](img/UseCases.png)
+![](img/CU_Ratatouille.png)
