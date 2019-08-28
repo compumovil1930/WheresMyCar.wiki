@@ -10,3 +10,4 @@ Este proyecto busca ayudar a las personas a localizar su vehículo y llegar a el
 ![](img/CU_Ratatouille.png)
 ### Mockups
 ![](Mockups_Ratatouille.pdf)
+[PDF Mockups](https://drive.google.com/open?id=1iYjLMn2OS1_E44KPhmSvrUUpu9Q5ezxP)
