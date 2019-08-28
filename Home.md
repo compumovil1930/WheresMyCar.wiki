@@ -1,8 +1,5 @@
-# WheresMyCar
-
-![](https://www.tuseguro.com/images/images/Blog/Contenido_Epico/prepara-tu-auto-viaje-5-tips-disfrutar/auto_mapa.jpg)
-
-Este proyecto busca ayudar a las personas a localizar su vehículo y llegar a el mediante el uso de geoposicionamiento y fotografías. Además se ofrece a los usuarios una calculadora del costo del servicio de parqueadero.
+# Ratatouille
+Este proyecto busca prestar un servicio de chef en casa para las personas que no quieren cocinar a pesar de tener los ingredientes y/o utensilios necesarios para hacerlo, también se puede contratar al chef para realizar un servicio de catering en el hogar
 ## Entregables
 ### Diagrama de clases
 ![](img/DC_Ratatouille.png)
