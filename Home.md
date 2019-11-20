@@ -8,3 +8,5 @@ Este proyecto busca prestar un servicio de chef en casa para las personas que no
 ### Mockups
 ![](Mockups_Ratatouille.pdf)
 [PDF Mockups](https://drive.google.com/open?id=1iYjLMn2OS1_E44KPhmSvrUUpu9Q5ezxP)
+![](Presentacion.pdf)
+[PDF Presentacion](https://docs.google.com/presentation/d/1vBZD-SNGVXwoXpEqO4t7zgkIgouTCt4CYSYTXOPVgww/edit?usp=sharing)
